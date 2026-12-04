@@ -1,0 +1,31 @@
+Order_ID,Customer,City,Category,Product,Unit_Price_INR,Quantity,Order_Date
+1001,Aarav,Delhi,Electronics,Laptop,65000.0,1,2026-10-02
+1002,Priya,Kolkata,Clothing,Jacket,2400.0,2,2026-10-03
+1003,Rohan,Mumbai,Electronics,Headphones,3200.0,1,2026-10-04
+1004,Sneha,Delhi,Home,Desk Lamp,1450.0,2,2026-10-05
+1005,Ishita,Pune,Clothing,Sneakers,4100.0,1,2026-10-06
+1006,Kabir,,Electronics,Monitor,12500.0,1,2026-10-07
+1007,Ananya,Kolkata,Home,Chair,5600.0,1,2026-10-08
+1008,Dev,Mumbai,Clothing,T-Shirt,799.0,3,2026-10-09
+1009,Meera,Delhi,Electronics,Keyboard,1800.0,2,2026-10-10
+1010,Arjun,Bengaluru,Home,Bookshelf,7200.0,1,2026-10-11
+1011,Diya,Pune,Clothing,Jeans,2200.0,2,2026-10-12
+1012,Vivaan,Jaipur,Electronics,Mouse,950.0,2,2026-10-13
+1013,Aditi,Kolkata,Home,Table,,1,2026-10-14
+1014,Reyansh,Delhi,Clothing,Sweater,1850.0,2,2026-10-15
+1015,Saanvi,Mumbai,Electronics,Tablet,28000.0,1,2026-10-16
+1016,Krish,Bengaluru,Home,Cushion,650.0,4,2026-10-17
+1017,Myra,Pune,Clothing,Dress,3500.0,1,2026-10-18
+1018,Advik,Jaipur,Electronics,Webcam,2700.0,1,2026-10-19
+1019,Tara,Delhi,Home,Rug,4300.0,1,2026-10-20
+1020,Ishaan,Kolkata,Clothing,Cap,499.0,2,2026-10-21
+1021,,Mumbai,Electronics,Laptop,65000.0,1,2026-10-22
+1022,Yash,Bengaluru,Home,Desk Lamp,1450.0,1,2026-10-23
+1023,Kiara,Pune,Clothing,Jacket,2400.0,1,2026-10-24
+1024,Atharv,Delhi,Electronics,Monitor,12500.0,2,2026-10-25
+1025,Riya,Jaipur,Home,Chair,5600.0,1,2026-10-26
+1026,Manav,Kolkata,Clothing,T-Shirt,799.0,2,2026-10-27
+1027,Zoya,Mumbai,Electronics,Headphones,3200.0,1,2026-10-28
+1028,Ayaan,Bengaluru,Home,Bookshelf,7200.0,1,2026-10-29
+1029,Pari,Pune,Clothing,Jeans,2200.0,1,2026-10-30
+1030,Dhruv,Delhi,Electronics,Mouse,950.0,3,2026-10-31
